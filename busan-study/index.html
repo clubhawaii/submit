@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>부산 원장님 매출 증대 스터디 신청</title>
+<meta name="description" content="12월 22일 (화) 오전 10시 · 한국학원총연합회 부산광역시지회 · 부산 지역 학원 원장님">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://clubhawaii.github.io/submit/busan-study/">
+<meta property="og:title" content="부산 매출전쟁 참가 신청">
+<meta property="og:description" content="12월 22일 (화) 오전 10시 · 한국학원총연합회 부산광역시지회 · 부산 지역 학원 원장님">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<style>
+  :root{
+    --bg:#0D1326; --card:#171F38; --accent:#2BBE91; --accent2:#FFD23F;
+    --text:#FFFFFF; --muted:#9AA3B8;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:'Pretendard','Noto Sans KR',sans-serif;min-height:100vh;display:flex;justify-content:center;padding:32px 16px}
+  .wrap{width:100%;max-width:480px}
+  .eyebrow{display:inline-flex;align-items:center;font-size:14px;font-weight:800;letter-spacing:.06em;color:var(--accent);border:2px solid var(--accent);border-radius:999px;padding:6px 16px;margin-bottom:16px}
+  h1{font-size:34px;line-height:1.25;font-weight:900;margin:0 0 10px;letter-spacing:-0.02em}
+  .sub{font-size:16px;line-height:1.6;color:var(--muted);margin:0 0 22px}
+  .info{background:var(--card);border:1px solid rgba(255,255,255,0.1);border-radius:18px;padding:20px 22px;display:flex;flex-direction:column;gap:10px;margin-bottom:26px}
+  .info p{margin:0;font-size:15px;line-height:1.6}
+  .info b{color:var(--accent);font-weight:800;margin-right:6px}
+  .perk{background:rgba(43,190,145,0.12);border:1px solid rgba(43,190,145,0.4);border-radius:14px;padding:14px 18px;font-size:14px;line-height:1.6;color:#CFEFE3;margin-bottom:26px}
+  label{display:block;font-size:14px;font-weight:700;color:var(--muted);margin:0 0 6px}
+  input,select{width:100%;padding:13px 14px;border-radius:12px;border:1px solid rgba(255,255,255,0.18);background:#0F1630;color:var(--text);font-size:16px;font-family:inherit;margin-bottom:18px}
+  input::placeholder{color:#5C6478}
+  input:focus,select:focus{outline:none;border-color:var(--accent)}
+  button{width:100%;padding:16px;border:none;border-radius:14px;background:var(--accent);color:#0D1326;font-size:17px;font-weight:900;cursor:pointer;font-family:inherit}
+  button:active{opacity:0.85}
+  button:disabled{opacity:0.55;cursor:default}
+  .err{display:none;margin:-4px 0 14px;font-size:14px;line-height:1.5;color:#FF9A9A}
+  .err.show{display:block}
+  .note{font-size:12px;line-height:1.6;color:#6B7389;margin-top:14px;text-align:center}
+  .done{display:none;background:var(--card);border:1px solid rgba(255,255,255,0.1);border-radius:18px;padding:24px;text-align:center}
+  .done.show{display:block}
+  .done:focus{outline:none}
+  .done h2{margin:0 0 10px;font-size:22px;line-height:1.35;font-weight:900}
+  .done p{margin:0 0 14px;font-size:15px;line-height:1.6;color:var(--muted)}
+  .done textarea{width:100%;min-height:120px;border-radius:12px;border:1px solid rgba(255,255,255,0.18);background:#0F1630;color:var(--text);font-size:14px;padding:12px;font-family:inherit;margin-bottom:14px;resize:none}
+  .btnrow{display:flex;gap:10px}
+  .btnrow button{font-size:15px;padding:13px}
+  .btnrow .ghost{background:transparent;border:1px solid rgba(255,255,255,0.3);color:var(--text);font-weight:700}
+  form.hide,.btnrow.hide{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="eyebrow">NEW · 부산 매출 스터디</p>
+  <h1>부산 매출전쟁<br>참가 신청</h1>
+  <p class="sub">겨울 매출, 재원생에서 먼저 채우고 신규로 키우는 법을 함께 만듭니다.</p>
+
+  <div class="info">
+    <p><b>일시</b>12월 22일 (화) 오전 10시 ~ 오후 1시</p>
+    <p><b>장소</b>부산 해운대구 선수촌로 182, 2층<br>한국학원총연합회 부산광역시지회</p>
+    <p><b>대상</b>부산 지역 학원 원장님</p>
+  </div>
+
+  <div class="perk">함께 참여를 원하시는 원장님이 계시면 동반 참석 가능합니다. 소개해 주신 회원 원장님께는 시험지 분석에 쓰실 수 있는 도토리를 선물로 드립니다.</div>
+
+  <form id="f" novalidate>
+    <label for="name">원장님 성함</label>
+    <input id="name" placeholder="홍길동" autocomplete="name" required>
+
+    <label for="academy">학원명</label>
+    <input id="academy" placeholder="OO학원" autocomplete="organization" required>
+
+    <label for="phone">연락처</label>
+    <input id="phone" type="tel" placeholder="010-0000-0000" autocomplete="tel" inputmode="tel" required>
+
+    <label for="guest">동반 참석 원장님 (선택)</label>
+    <input id="guest" placeholder="성함 · 학원명 (없으면 비워두세요)">
+
+    <label for="ref">소개해 주신 회원 원장님 성함 (선택)</label>
+    <input id="ref" placeholder="도토리 선물 대상 · 없으면 비워두세요">
+
+    <p class="err" id="err" role="alert"></p>
+    <button type="submit" id="btn">신청하기</button>
+    <p class="note">입력하신 정보는 스터디 안내에만 사용합니다.</p>
+  </form>
+
+  <div class="done" id="done" tabindex="-1">
+    <h2 id="doneTitle"></h2>
+    <p id="doneMsg"></p>
+    <textarea id="summary" readonly aria-label="신청 내용"></textarea>
+    <div class="btnrow" id="smsRow">
+      <button type="button" class="ghost" id="copyBtn" onclick="copySummary()">내용 복사</button>
+      <button type="button" onclick="openSms()">문자로 보내기</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* 신청 저장 주소 — 구글 시트에 붙은 Apps Script 웹 앱 주소(…/exec)
+   서버 코드: Desktop/etc/부산스터디_apps_script.gs
+   비어 있거나 저장이 안 되면, 예전처럼 신청 내용을 아래 번호로 문자 보내 달라고 안내합니다 */
+const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzKSqd-04AolIWzzFeIg175jxdN3tG--WiebQRQXeI1z5Sqq-2wP46ZvLjbwK1ZIksi/exec";
+const PHONE = "01066366296";
+const PHONE_SHOW = "010-6636-6296";
+
+const $ = id => document.getElementById(id);
+let lastBody = "";
+
+function values(){
+  return {
+    name:    $('name').value.trim(),
+    academy: $('academy').value.trim(),
+    phone:   $('phone').value.trim(),
+    guest:   $('guest').value.trim(),
+    ref:     $('ref').value.trim()
+  };
+}
+
+function buildBody(v){
+  let body = `[부산 매출 스터디 신청]\n성함: ${v.name}\n학원명: ${v.academy}\n연락처: ${v.phone}`;
+  if(v.guest) body += `\n동반 참석: ${v.guest}`;
+  if(v.ref) body += `\n소개 원장님: ${v.ref}`;
+  return body;
+}
+
+/* 헤더를 붙이지 않아야(text/plain) 브라우저 사전 요청 없이 Apps Script 로 바로 갑니다.
+   응답을 읽어서 시트에 실제로 써졌을 때만 「접수되었어요」를 띄웁니다 */
+async function send(data){
+  if(!APPS_SCRIPT_URL) throw new Error('APPS_SCRIPT_URL 이 비어 있어요');
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 20000);
+  try{
+    const r = await fetch(APPS_SCRIPT_URL, { method:'POST', body:JSON.stringify(data), signal:ctrl.signal });
+    if(!r.ok) throw new Error('HTTP ' + r.status);
+    const res = await r.json();
+    if(res && res.ok) return res;
+    const e = new Error((res && res.error) || '서버 응답 오류');
+    e.code = res && res.code;
+    throw e;
+  }finally{
+    clearTimeout(timer);
+  }
+}
+
+function showErr(msg){
+  $('err').textContent = msg;
+  $('err').classList.toggle('show', !!msg);
+}
+
+const DONE = {
+  ok: {
+    title: '신청이 접수되었어요',
+    msg: '12월 22일 (화) 오전 10시,\n한국학원총연합회 부산광역시지회에서 뵙겠습니다.',
+    sms: false
+  },
+  dup: {
+    title: '이미 신청되어 있어요',
+    msg: `이 연락처로 접수된 신청이 있어요.\n바꾸실 내용이 있으면 ${PHONE_SHOW}으로 문자 주세요.`,
+    sms: true
+  },
+  fail: {
+    title: '신청이 저장되지 않았어요',
+    msg: `아래 내용을 ${PHONE_SHOW}으로 문자 보내 주시면 접수해 드릴게요.`,
+    sms: true
+  }
+};
+
+function showDone(kind){
+  const d = DONE[kind];
+  $('doneTitle').textContent = d.title;
+  $('doneMsg').innerText = d.msg;
+  $('summary').value = lastBody;
+  $('smsRow').classList.toggle('hide', !d.sms);
+  $('f').classList.add('hide');
+  $('done').classList.add('show');
+  $('done').focus();
+  window.scrollTo({ top: $('done').offsetTop - 24, behavior: 'smooth' });
+}
+
+$('f').addEventListener('submit', async function(e){
+  e.preventDefault();
+  showErr('');
+  const v = values();
+  if(!v.name){ showErr('원장님 성함을 적어 주세요'); $('name').focus(); return; }
+  if(!v.academy){ showErr('학원명을 적어 주세요'); $('academy').focus(); return; }
+  const tel = v.phone.replace(/\D/g, '');
+  if(tel.length < 9 || tel.length > 11){ showErr('연락처를 다시 확인해 주세요'); $('phone').focus(); return; }
+
+  lastBody = buildBody(v);
+  const btn = $('btn');
+  btn.disabled = true;
+  btn.textContent = '보내는 중…';
+  try{
+    const res = await send({ action:'apply', ...v });
+    showDone(res.dup ? 'dup' : 'ok');
+  }catch(err){
+    console.error(err);
+    if(err.code === 'input'){
+      showErr(err.message);
+      btn.disabled = false;
+      btn.textContent = '신청하기';
+      return;
+    }
+    showDone('fail');
+  }
+});
+
+function openSms(){
+  const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent);
+  const sep = isIOS ? "&" : "?";
+  window.location.href = `sms:${PHONE}${sep}body=${encodeURIComponent(lastBody)}`;
+}
+
+function copySummary(){
+  const ta = $('summary');
+  ta.select();
+  document.execCommand('copy');
+  if(navigator.clipboard) navigator.clipboard.writeText(ta.value).catch(()=>{});
+  const b = $('copyBtn');
+  b.textContent = '복사했어요';
+  setTimeout(() => { b.textContent = '내용 복사'; }, 1500);
+}
+</script>
+</body>
+</html>
